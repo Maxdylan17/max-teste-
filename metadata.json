@@ -1,0 +1,8 @@
+{
+  "name": "ContentOS",
+  "description": "ContentOS is the first end-to-end content platform that uses AI to transform your business goals into complete marketing campaigns. Define your strategy once, and our AI generates posts, emails, articles, and images for all your channels.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
